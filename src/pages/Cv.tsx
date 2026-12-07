@@ -31,6 +31,14 @@ const cvSkillGroups = [
   ),
 }))
 
+const softSkills = [
+  'Rigoureux',
+  'Autonome',
+  'Esprit d’analyse',
+  'Sens de l’organisation',
+  'Travail en équipe',
+]
+
 function SectionTitle({ children }: { children: ReactNode }) {
   return (
     <h2 className="flex items-center gap-2 border-b border-[#dbe4ee] pb-1.5 text-[8.6pt] font-bold tracking-[0.16em] text-stone-900 uppercase">
@@ -73,7 +81,7 @@ export function Cv() {
       </div>
 
       <article className="cv-page mx-auto my-8 w-[210mm] bg-white text-stone-800 shadow-sm print:my-0 print:shadow-none">
-        <header className="flex h-[40mm] items-center justify-between gap-8 bg-[#1f3a5f] px-[14mm] text-white">
+        <header className="flex h-[40mm] items-center justify-between gap-8 border-b border-[#2c5d8a] bg-[#1f3a5f] px-[14mm] text-white">
           <div className="min-w-0">
             <h1 className="font-serif text-[24pt] leading-tight font-bold tracking-tight text-white">
               {profile.name}
@@ -99,8 +107,8 @@ export function Cv() {
           />
         </header>
 
-        <div className="grid grid-cols-[68mm_1fr] pb-[10mm]">
-          <aside className="col-start-1 row-start-1 border-r border-[#dbe4ee] bg-[#f3f6fa] px-6 py-8">
+        <div className="grid min-h-[257mm] grid-cols-[68mm_1fr]">
+          <aside className="col-start-1 row-start-1 flex flex-col border-r border-[#dbe4ee] bg-[#f3f6fa] px-6 pt-8 pb-[10mm]">
             <section>
               <SidebarTitle>Profil</SidebarTitle>
               <p className="mt-2 text-[8pt] leading-[1.5] text-stone-600">{profile.summary}</p>
@@ -154,8 +162,15 @@ export function Cv() {
               </p>
             </section>
 
+            <section className="mt-4">
+              <SidebarTitle>Savoir-être</SidebarTitle>
+              <p className="mt-2 text-[7.9pt] leading-[1.5] text-stone-700">
+                {softSkills.join(' · ')}
+              </p>
+            </section>
+
             {references.length ? (
-              <section className="mt-4">
+              <section className="mt-auto pt-4">
                 <SidebarTitle>Référence</SidebarTitle>
                 <div className="mt-2">
                   {references.map((reference) => (
@@ -172,7 +187,7 @@ export function Cv() {
             ) : null}
           </aside>
 
-          <main className="col-start-2 row-start-1 py-[8mm] pr-[14mm] pl-[8mm]">
+          <main className="col-start-2 row-start-1 pt-[8mm] pr-[14mm] pb-[10mm] pl-[8mm]">
             <section>
               <SectionTitle>Expériences professionnelles</SectionTitle>
               <div className="mt-2.5 space-y-3">
