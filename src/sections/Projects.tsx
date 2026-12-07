@@ -120,7 +120,7 @@ export function Projects() {
       id="projets"
       eyebrow="Projets"
       title="Des projets livrés, dont deux applications en production"
-      description="Deux applications métier développées de bout en bout — conception, développement, base de données, authentification, conteneurisation et documentation — ainsi que la personnalisation d’une solution open source de gestion d’IT."
+      description="Deux applications métier développées de bout en bout — conception, développement, base de données, authentification, conteneurisation et documentation — ainsi que la personnalisation d’une solution open source de gestion informatique."
       className="bg-[var(--surface-glass)] border-y border-[var(--border-subtle)] backdrop-blur-sm"
     >
       <div className="flex flex-col gap-5">

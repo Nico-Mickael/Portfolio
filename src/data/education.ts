@@ -16,6 +16,6 @@ export const education: Education[] = [
 
 export const interests: Interest[] = [
   { label: 'Lecture', icon: Library },
-  { label: 'Basketball', icon: Dumbbell },
+  { label: 'Basket-ball', icon: Dumbbell },
   { label: 'Musique', icon: Music },
 ]

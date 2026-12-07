@@ -13,7 +13,7 @@ export const experiences: Experience[] = [
     missions: [
       'Assistance aux utilisateurs, dépannage des équipements informatiques et maintenance des systèmes.',
       'Personnalisation de GLPI pour le suivi des demandes et du parc informatique.',
-      'Création d’une application web de gestion logistique et de convoiage.',
+      'Création d’une application web de gestion logistique et de convoyage.',
       'Déploiement de l’application dans un environnement conteneurisé.',
     ],
     stack: ['GLPI', 'Docker', 'React', 'Express', 'PostgreSQL', 'Windows', 'Linux'],
@@ -34,8 +34,8 @@ export const experiences: Experience[] = [
     endDate: '30/11/2025',
     missions: [
       'Mise en place d’un outil SIEM pour centraliser et analyser les événements de sécurité.',
-      'Amélioration de la détection des incidents et automatisation de l’alerting.',
-      'Notifications par e-mail et blocage automatique d’adresse IP.',
+      'Amélioration de la détection des incidents et automatisation des alertes.',
+      'Notifications par e-mail et blocage automatique d’adresses IP.',
     ],
     stack: ['SIEM', 'Suricata', 'Snort', 'SSL/TLS', 'Linux'],
   },

@@ -5,7 +5,7 @@ import type { Project } from '../types'
 export const projects: Project[] = [
   {
     id: 'gmao',
-    name: 'GMAO Industrielle',
+    name: 'GMAO industrielle',
     subtitle: 'Gestion de Maintenance Assistée par Ordinateur',
     description:
       'Application web multi-site pour centraliser le patrimoine technique, les demandes d’intervention, les ordres de travail, la maintenance préventive et corrective, les stocks, les coûts et les KPI.',
@@ -14,7 +14,7 @@ export const projects: Project[] = [
     icon: Wrench,
     period: '2026',
     status: 'Projet complet — 3 phases livrées',
-    role: 'Développeur full-stack & administrateur infrastructure',
+    role: 'Développeur full-stack & administrateur d’infrastructure',
     stack: [
       'React 18',
       'Vite',
@@ -28,16 +28,16 @@ export const projects: Project[] = [
       'Nginx',
     ],
     features: [
-      'Authentification JWT et RBAC appliqués côté API et côté menus, sur 5 rôles (administrateur, responsable maintenance, technicien, opérateur, production).',
+      'Authentification JWT et RBAC appliqués côté API et dans les menus, pour 5 rôles (administrateur, responsable maintenance, technicien, opérateur, production).',
       'Arborescence du patrimoine : site → bâtiment → atelier → ligne → équipement, avec fiche équipement, documents et QR code.',
       'Workflow des demandes d’intervention : nouvelle → analyse → acceptée/refusée → planifiée.',
       'Workflow des ordres de travail : créé → planifié → en cours → terminé → clôturé.',
       'Gestion de stock : entrées, sorties, réservations, transferts, inventaire et alerte de seuil minimum.',
       'Maintenance préventive par calendrier, compteur ou condition, avec génération automatique des ordres de travail.',
-      'Gammes de maintenance : check-lists avec résultats conforme / non conforme / non applicable.',
+      'Gammes de maintenance : listes de contrôle avec résultats conformes / non conformes / non applicables.',
       'Planning jour / semaine / mois et charge des techniciens.',
       'Analyse des pannes par la méthode des 5 Pourquoi, temps d’arrêt et coût.',
-      'KPI : MTTR, disponibilité, taux de préventif, coûts main-d’œuvre et pièces, tendance sur 6 mois.',
+      'KPI : MTTR, disponibilité, taux de préventif, coûts de main-d’œuvre et de pièces, tendance sur 6 mois.',
       'Fournisseurs et contrats avec alerte d’échéance, journal d’audit des actions sensibles.',
       'Convention de réponse API uniforme : pagination, filtres et erreurs structurées.',
     ],
@@ -57,7 +57,7 @@ export const projects: Project[] = [
   },
   {
     id: 'logistique',
-    name: 'Gestion Logistique & Convoiage',
+    name: 'Gestion logistique & convoyage',
     subtitle: 'Optimisation des sorties de véhicules',
     description:
       'Application web de gestion des demandes de transport, de planification des sorties et de suivi de flotte, avec regroupement automatique des demandes compatibles et tableau de bord temps réel.',
@@ -87,7 +87,7 @@ export const projects: Project[] = [
       'Suivi kilométrique départ / arrivée avec calcul de la distance et clôture de la sortie.',
       'Notifications temps réel via Socket.io, par utilisateur.',
       'Tableau de bord administrateur : sorties par période, kilomètres par véhicule, taux de disponibilité de la flotte.',
-      'Containerisation complète avec Docker Compose (PostgreSQL, backend, frontend).',
+      'Conteneurisation complète avec Docker Compose (PostgreSQL, backend, frontend).',
     ],
     highlights: [
       { label: 'Commits', value: '26' },
@@ -108,7 +108,7 @@ export const projects: Project[] = [
   {
     id: 'glpi',
     name: 'Personnalisation de GLPI',
-    subtitle: 'Adaptation d’une solution open source de gestion d’IT',
+    subtitle: 'Adaptation d’une solution open source de gestion informatique',
     description:
       'Personnalisation de GLPI, solution open source de gestion de parc informatique et de tickets (PHP / MySQL), en modifiant son code source pour l’adapter aux besoins du service informatique.',
     // TODO(mickael) : préciser le contexte réel du besoin (qu’est-ce qui
