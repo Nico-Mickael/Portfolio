@@ -33,8 +33,8 @@ const cvSkillGroups = [
 
 function SectionTitle({ children }: { children: ReactNode }) {
   return (
-    <h2 className="flex items-center gap-2 border-b border-blue-100 pb-1.5 text-[8.6pt] font-bold tracking-[0.16em] text-stone-900 uppercase">
-      <span aria-hidden className="h-1.5 w-1.5 shrink-0 bg-[#1d4ed8]" />
+    <h2 className="flex items-center gap-2 border-b border-[#dbe4ee] pb-1.5 text-[8.6pt] font-bold tracking-[0.16em] text-stone-900 uppercase">
+      <span aria-hidden className="h-1.5 w-1.5 shrink-0 bg-[#2c5d8a]" />
       {children}
     </h2>
   )
@@ -42,8 +42,8 @@ function SectionTitle({ children }: { children: ReactNode }) {
 
 function SidebarTitle({ children }: { children: ReactNode }) {
   return (
-    <h2 className="flex items-center gap-2 border-b border-blue-100 pb-1 text-[7.8pt] font-bold tracking-[0.16em] text-stone-900 uppercase">
-      <span aria-hidden className="h-1.5 w-1.5 shrink-0 bg-[#1d4ed8]" />
+    <h2 className="flex items-center gap-2 border-b border-[#dbe4ee] pb-1 text-[7.8pt] font-bold tracking-[0.16em] text-stone-900 uppercase">
+      <span aria-hidden className="h-1.5 w-1.5 shrink-0 bg-[#2c5d8a]" />
       {children}
     </h2>
   )
@@ -64,7 +64,7 @@ export function Cv() {
           <button
             type="button"
             onClick={() => window.print()}
-            className="bg-brand-700 hover:bg-brand-800 inline-flex h-10 items-center gap-2 rounded-lg px-4 text-sm font-medium text-white transition-colors"
+            className="inline-flex h-10 items-center gap-2 rounded-lg bg-[#1f3a5f] px-4 text-sm font-medium text-white transition-colors hover:bg-[#162a45]"
           >
             <Printer className="h-4 w-4" />
             Imprimer / Enregistrer en PDF
@@ -73,15 +73,15 @@ export function Cv() {
       </div>
 
       <article className="cv-page mx-auto my-8 w-[210mm] bg-white text-stone-800 shadow-sm print:my-0 print:shadow-none">
-        <header className="flex h-[40mm] items-center justify-between gap-8 bg-[#1d4ed8] px-[14mm] text-white">
+        <header className="flex h-[40mm] items-center justify-between gap-8 bg-[#1f3a5f] px-[14mm] text-white">
           <div className="min-w-0">
             <h1 className="font-serif text-[24pt] leading-tight font-bold tracking-tight text-white">
               {profile.name}
             </h1>
-            <p className="mt-1 text-[8.5pt] font-semibold tracking-[0.12em] text-blue-200 uppercase">
+            <p className="mt-1 text-[8.5pt] font-semibold tracking-[0.12em] text-[#c8d7e7] uppercase">
               {profile.headline}
             </p>
-            <div className="mt-3 space-y-0.5 text-[8pt] leading-[1.5] text-blue-100">
+            <div className="mt-3 space-y-0.5 text-[8pt] leading-[1.5] text-[#e1e9f1]">
               <p>
                 {profile.location} · {profile.phone}
               </p>
@@ -100,7 +100,7 @@ export function Cv() {
         </header>
 
         <div className="grid grid-cols-[68mm_1fr] pb-[10mm]">
-          <aside className="col-start-1 row-start-1 border-r border-blue-100 bg-blue-50 px-6 py-8">
+          <aside className="col-start-1 row-start-1 border-r border-[#dbe4ee] bg-[#f3f6fa] px-6 py-8">
             <section>
               <SidebarTitle>Profil</SidebarTitle>
               <p className="mt-2 text-[8pt] leading-[1.5] text-stone-600">{profile.summary}</p>
@@ -127,7 +127,7 @@ export function Cv() {
                   <div key={item.id}>
                     <p className="text-[8.2pt] font-semibold text-stone-900">{item.degree}</p>
                     <p className="text-[7.7pt] leading-snug text-stone-600">{item.school}</p>
-                    <p className="mt-0.5 text-[7.6pt] font-semibold text-[#1d4ed8]">
+                    <p className="mt-0.5 text-[7.6pt] font-semibold text-[#2c5d8a]">
                       {item.period}
                     </p>
                   </div>
@@ -162,7 +162,7 @@ export function Cv() {
                     <div key={reference.name}>
                       <p className="text-[7.9pt] font-semibold text-stone-900">{reference.name}</p>
                       <p className="text-[7.3pt] leading-snug text-stone-600">{reference.label}</p>
-                      <p className="mt-0.5 text-[7.5pt] font-medium text-[#1d4ed8]">
+                      <p className="mt-0.5 text-[7.5pt] font-medium text-[#2c5d8a]">
                         {reference.phone}
                       </p>
                     </div>
@@ -183,11 +183,11 @@ export function Cv() {
                         {experience.role}
                         <span className="font-medium text-stone-600"> — {experience.company}</span>
                       </h3>
-                      <span className="shrink-0 text-[8pt] font-semibold whitespace-nowrap text-[#1d4ed8]">
+                      <span className="shrink-0 text-[8pt] font-semibold whitespace-nowrap text-[#2c5d8a]">
                         {experience.period}
                       </span>
                     </div>
-                    <ul className="mt-1 list-disc space-y-0.5 pl-4 text-[8.6pt] leading-[1.45] text-stone-700 marker:text-[#1d4ed8]">
+                    <ul className="mt-1 list-disc space-y-0.5 pl-4 text-[8.6pt] leading-[1.45] text-stone-700 marker:text-[#2c5d8a]">
                       {experience.missions.map((mission) => (
                         <li key={mission}>{mission}</li>
                       ))}
@@ -212,7 +212,7 @@ export function Cv() {
                         {project.name}
                         <span className="font-normal text-stone-500"> — {project.subtitle}</span>
                       </h3>
-                      <span className="shrink-0 text-[8pt] font-semibold whitespace-nowrap text-[#1d4ed8]">
+                      <span className="shrink-0 text-[8pt] font-semibold whitespace-nowrap text-[#2c5d8a]">
                         {project.period}
                       </span>
                     </div>
