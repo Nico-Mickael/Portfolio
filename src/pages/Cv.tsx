@@ -33,8 +33,8 @@ const cvSkillGroups = [
 
 function SectionTitle({ children }: { children: ReactNode }) {
   return (
-    <h2 className="flex items-center gap-2 border-b border-slate-200 pb-1.5 text-[8.6pt] font-bold tracking-[0.16em] text-slate-900 uppercase">
-      <span aria-hidden className="h-1.5 w-1.5 shrink-0 bg-[#1e3a8a]" />
+    <h2 className="flex items-center gap-2 border-b border-rose-100 pb-1.5 text-[8.6pt] font-bold tracking-[0.16em] text-stone-900 uppercase">
+      <span aria-hidden className="h-1.5 w-1.5 shrink-0 bg-[#7f1d1d]" />
       {children}
     </h2>
   )
@@ -42,8 +42,8 @@ function SectionTitle({ children }: { children: ReactNode }) {
 
 function SidebarTitle({ children }: { children: ReactNode }) {
   return (
-    <h2 className="flex items-center gap-2 border-b border-slate-200 pb-1 text-[7.8pt] font-bold tracking-[0.16em] text-slate-900 uppercase">
-      <span aria-hidden className="h-1.5 w-1.5 shrink-0 bg-[#1e3a8a]" />
+    <h2 className="flex items-center gap-2 border-b border-rose-100 pb-1 text-[7.8pt] font-bold tracking-[0.16em] text-stone-900 uppercase">
+      <span aria-hidden className="h-1.5 w-1.5 shrink-0 bg-[#7f1d1d]" />
       {children}
     </h2>
   )
@@ -72,59 +72,56 @@ export function Cv() {
         </div>
       </div>
 
-      <article className="cv-page mx-auto my-8 w-[210mm] bg-white text-slate-800 shadow-sm print:my-0 print:shadow-none">
-        <header className="px-[16mm] pt-[10mm] pb-[4mm]">
-          <div className="flex items-start justify-between gap-8">
-            <div className="min-w-0">
-              <h1 className="font-serif text-[24pt] leading-[1.05] font-bold tracking-tight text-[#1e3a8a]">
-                {profile.name}
-              </h1>
-              <p className="mt-2 text-[8.2pt] font-medium tracking-[0.16em] text-slate-500 uppercase">
-                {profile.headline}
+      <article className="cv-page mx-auto my-8 w-[210mm] bg-white text-stone-800 shadow-sm print:my-0 print:shadow-none">
+        <header className="flex h-[40mm] items-center justify-between gap-8 bg-[#7f1d1d] px-[14mm] text-white">
+          <div className="min-w-0">
+            <h1 className="font-serif text-[24pt] leading-tight font-bold tracking-tight text-white">
+              {profile.name}
+            </h1>
+            <p className="mt-1 text-[8.5pt] font-semibold tracking-[0.12em] text-rose-200 uppercase">
+              {profile.headline}
+            </p>
+            <div className="mt-3 space-y-0.5 text-[8pt] leading-[1.5] text-rose-100">
+              <p>
+                {profile.location} · {profile.phone}
               </p>
-              <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-[7.6pt] text-slate-500">
-                <span>{profile.location}</span>
-                <span>{profile.phone}</span>
-                <span>{profile.email}</span>
-                <span>github.com/Nico-Mickael</span>
-              </div>
+              <p>
+                {profile.email} · github.com/Nico-Mickael
+              </p>
             </div>
-            <img
-              src={photo}
-              alt={profile.name}
-              width={420}
-              height={551}
-              className="h-[26mm] w-[20mm] shrink-0 rounded-sm object-cover object-top ring-1 ring-slate-200"
-            />
           </div>
-          <div className="relative mt-4 h-px w-full bg-slate-200">
-            <span aria-hidden className="absolute top-0 left-0 h-px w-12 bg-[#1e3a8a]" />
-          </div>
+          <img
+            src={photo}
+            alt={profile.name}
+            width={420}
+            height={551}
+            className="h-[28mm] w-[21mm] shrink-0 rounded-sm border-2 border-white/80 object-cover object-top"
+          />
         </header>
 
-        <div className="grid grid-cols-[1fr_60mm] px-[16mm] pb-[10mm]">
-          <main className="pr-7">
+        <div className="grid grid-cols-[1fr_68mm] pb-[10mm]">
+          <main className="py-[8mm] pr-[8mm] pl-[14mm]">
             <section>
               <SectionTitle>Expériences professionnelles</SectionTitle>
               <div className="mt-2.5 space-y-3">
                 {experiences.map((experience) => (
                   <div key={experience.id} className="cv-block">
                     <div className="flex items-baseline justify-between gap-4">
-                      <h3 className="text-[9.6pt] font-semibold text-slate-900">
+                      <h3 className="text-[9.6pt] font-semibold text-stone-900">
                         {experience.role}
-                        <span className="font-medium text-slate-600"> — {experience.company}</span>
+                        <span className="font-medium text-stone-600"> — {experience.company}</span>
                       </h3>
-                      <span className="shrink-0 text-[8pt] font-semibold whitespace-nowrap text-[#1e3a8a]">
+                      <span className="shrink-0 text-[8pt] font-semibold whitespace-nowrap text-[#7f1d1d]">
                         {experience.period}
                       </span>
                     </div>
-                    <ul className="mt-1 list-disc space-y-0.5 pl-4 text-[8.6pt] leading-[1.45] text-slate-700 marker:text-[#1e3a8a]">
+                    <ul className="mt-1 list-disc space-y-0.5 pl-4 text-[8.6pt] leading-[1.45] text-stone-700 marker:text-[#7f1d1d]">
                       {experience.missions.map((mission) => (
                         <li key={mission}>{mission}</li>
                       ))}
                     </ul>
                     {experience.stack?.length ? (
-                      <p className="mt-1 text-[7.6pt] leading-snug text-slate-500">
+                      <p className="mt-1 text-[7.6pt] leading-snug text-stone-500">
                         Stack : {experience.stack.join(' · ')}
                       </p>
                     ) : null}
@@ -139,18 +136,18 @@ export function Cv() {
                 {projects.map((project) => (
                   <div key={project.id} className="cv-block">
                     <div className="flex items-baseline justify-between gap-4">
-                      <h3 className="text-[9.6pt] font-semibold text-slate-900">
+                      <h3 className="text-[9.6pt] font-semibold text-stone-900">
                         {project.name}
-                        <span className="font-normal text-slate-500"> — {project.subtitle}</span>
+                        <span className="font-normal text-stone-500"> — {project.subtitle}</span>
                       </h3>
-                      <span className="shrink-0 text-[8pt] font-semibold whitespace-nowrap text-[#1e3a8a]">
+                      <span className="shrink-0 text-[8pt] font-semibold whitespace-nowrap text-[#7f1d1d]">
                         {project.period}
                       </span>
                     </div>
-                    <p className="mt-0.5 text-[8.6pt] leading-[1.45] text-slate-700">
+                    <p className="mt-0.5 text-[8.6pt] leading-[1.45] text-stone-700">
                       {project.description}
                     </p>
-                    <p className="mt-0.5 text-[7.6pt] leading-snug text-slate-500">
+                    <p className="mt-0.5 text-[7.6pt] leading-snug text-stone-500">
                       Stack : {project.stack.join(' · ')}
                     </p>
                   </div>
@@ -159,10 +156,10 @@ export function Cv() {
             </section>
           </main>
 
-          <aside className="border-l border-slate-200 pl-7">
+          <aside className="border-l border-rose-100 bg-rose-50 px-6 py-8">
             <section>
               <SidebarTitle>Profil</SidebarTitle>
-              <p className="mt-2 text-[8pt] leading-[1.5] text-slate-600">{profile.summary}</p>
+              <p className="mt-2 text-[8pt] leading-[1.5] text-stone-600">{profile.summary}</p>
             </section>
 
             <section className="mt-4">
@@ -170,8 +167,8 @@ export function Cv() {
               <div className="mt-2 space-y-1.5">
                 {cvSkillGroups.map((group) => (
                   <div key={group.title}>
-                    <p className="text-[7.7pt] font-semibold text-slate-900">{group.title}</p>
-                    <p className="mt-0.5 text-[7.5pt] leading-[1.4] text-slate-600">
+                    <p className="text-[7.7pt] font-semibold text-stone-900">{group.title}</p>
+                    <p className="mt-0.5 text-[7.5pt] leading-[1.4] text-stone-600">
                       {group.items.join(', ')}
                     </p>
                   </div>
@@ -184,9 +181,9 @@ export function Cv() {
               <div className="mt-2">
                 {education.map((item) => (
                   <div key={item.id}>
-                    <p className="text-[8.2pt] font-semibold text-slate-900">{item.degree}</p>
-                    <p className="text-[7.7pt] leading-snug text-slate-600">{item.school}</p>
-                    <p className="mt-0.5 text-[7.6pt] font-semibold text-[#1e3a8a]">
+                    <p className="text-[8.2pt] font-semibold text-stone-900">{item.degree}</p>
+                    <p className="text-[7.7pt] leading-snug text-stone-600">{item.school}</p>
+                    <p className="mt-0.5 text-[7.6pt] font-semibold text-[#7f1d1d]">
                       {item.period}
                     </p>
                   </div>
@@ -196,11 +193,11 @@ export function Cv() {
 
             <section className="mt-4">
               <SidebarTitle>Langues</SidebarTitle>
-              <ul className="mt-2 space-y-1 text-[7.9pt] leading-snug text-slate-700">
+              <ul className="mt-2 space-y-1 text-[7.9pt] leading-snug text-stone-700">
                 {languages.map((language) => (
                   <li key={language.name} className="flex items-baseline justify-between gap-2">
                     <span>{language.name}</span>
-                    <span className="text-[7.3pt] text-slate-500">{language.level}</span>
+                    <span className="text-[7.3pt] text-stone-500">{language.level}</span>
                   </li>
                 ))}
               </ul>
@@ -208,7 +205,7 @@ export function Cv() {
 
             <section className="mt-4">
               <SidebarTitle>Centres d’intérêt</SidebarTitle>
-              <p className="mt-2 text-[7.9pt] leading-[1.5] text-slate-700">
+              <p className="mt-2 text-[7.9pt] leading-[1.5] text-stone-700">
                 {interests.map((interest) => interest.label).join(' · ')}
               </p>
             </section>
@@ -219,11 +216,9 @@ export function Cv() {
                 <div className="mt-2">
                   {references.map((reference) => (
                     <div key={reference.name}>
-                      <p className="text-[7.9pt] font-semibold text-slate-900">
-                        {reference.name}
-                      </p>
-                      <p className="text-[7.3pt] leading-snug text-slate-600">{reference.label}</p>
-                      <p className="mt-0.5 text-[7.5pt] font-medium text-[#1e3a8a]">
+                      <p className="text-[7.9pt] font-semibold text-stone-900">{reference.name}</p>
+                      <p className="text-[7.3pt] leading-snug text-stone-600">{reference.label}</p>
+                      <p className="mt-0.5 text-[7.5pt] font-medium text-[#7f1d1d]">
                         {reference.phone}
                       </p>
                     </div>
