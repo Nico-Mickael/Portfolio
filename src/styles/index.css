@@ -228,14 +228,21 @@
     display: none !important;
   }
 
-  /* keep CV blocks from being cut in half by a page break */
-  article section,
-  article header {
+  /* keep CV entries from being cut in half by a page break */
+  .cv-block {
     break-inside: avoid;
+  }
+
+  .cv-page {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 0 auto;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
   }
 
   @page {
     size: A4;
-    margin: 12mm;
+    margin: 0;
   }
 }
